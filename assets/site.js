@@ -20,20 +20,20 @@ const TRACKS = {
   },
   writing: {
     id: "writing",
-    label: "知识写作工作台",
-    kicker: "Knowledge Writing",
-    note: "阅读、可视化、站点、队列和精确提问五个入口，面向知识生产与公开写作。",
-    cta: "查看写作工作台",
-    repo: "https://github.com/sushuqiong/ai-knowledge-writing-skill",
+    label: "写作与产品工程",
+    kicker: "Writing + Product Engineering",
+    note: "从证据写作到小程序、Agent 可靠性与产品拆解，把真实任务整理成可复用、可检查的工作流。",
+    cta: "查看完整作品集",
+    repo: "https://sushuqiong.github.io/agent-skills-showcase/",
     tint: "writing",
   },
   visual: {
     id: "visual",
-    label: "R 图形风格系统",
-    kicker: "R Graphics System",
-    note: "以 multiplot 为核心，把常见统计软件图形风格收进 ggplot2 工作流。",
-    cta: "查看图形风格系统",
-    repo: "https://github.com/sushuqiong/multiplot",
+    label: "视觉与创意工具",
+    kicker: "Visual + Creative Tools",
+    note: "以 multiplot、头像框、个人网站和 ASCII 引擎为核心，连接数据可视化与创意编码。",
+    cta: "查看完整作品集",
+    repo: "https://sushuqiong.github.io/agent-skills-showcase/",
     tint: "visual",
   },
 }
@@ -4082,7 +4082,7 @@ function initManifestoArt2() {
   section.appendChild(wrap)
 }
 
-initManifestoArt2()
+initManifestoArt2();
 
 /* v102：滚动状态标记（供导航光线使用） */
 (function () {
