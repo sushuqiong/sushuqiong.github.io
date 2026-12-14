@@ -4,7 +4,12 @@
     "title": "AI Knowledge Workbench",
     "lane": "writing",
     "category": "Knowledge",
-    "tags": ["writing", "routing", "privacy", "pages"],
+    "tags": [
+      "writing",
+      "routing",
+      "privacy",
+      "pages"
+    ],
     "summary": "Five-lane Codex workbench for source reading, visualization briefs, GitHub Pages surfaces, task queues, and precision review.",
     "detail": "A route-first knowledge workflow that turns scattered source reading, page building, and public-safe writing into repeatable lanes.",
     "repo": "https://github.com/sushuqiong/ai-knowledge-writing-skill",
@@ -17,11 +22,16 @@
     "title": "Medical Research AI Navigator",
     "lane": "medical",
     "category": "Medical Research",
-    "tags": ["medical", "statistics", "bioinformatics", "paper"],
+    "tags": [
+      "medical",
+      "statistics",
+      "bioinformatics",
+      "paper"
+    ],
     "summary": "Three-lane navigator for medical research planning: statistics, bioinformatics, and paper-ready outputs.",
     "detail": "Built for clinical statistics, oncology bioinformatics, TCGA/GEO workflows, single-cell analysis, and manuscript packaging.",
     "repo": "https://github.com/sushuqiong/med-research-ai-navigator",
-    "demo": "",
+    "demo": "https://sushuqiong.github.io/med-research-ai-navigator/",
     "language": "Markdown",
     "updated": "2026-07-26"
   },
@@ -30,24 +40,34 @@
     "title": "AI Product Teardown Studio",
     "lane": "writing",
     "category": "AI Product",
-    "tags": ["ai-product", "analysis", "patterns", "originality"],
+    "tags": [
+      "ai-product",
+      "analysis",
+      "patterns",
+      "originality"
+    ],
     "summary": "Workbench for classifying repositories, mapping AI surfaces, extracting reusable patterns, and drafting originality-safe skills.",
     "detail": "Useful when turning external product observations into safe, original, reusable workflow ideas.",
     "repo": "https://github.com/sushuqiong/ai-product-teardown-studio",
-    "demo": "",
+    "demo": "https://sushuqiong.github.io/ai-product-teardown-studio/",
     "language": "Python",
-    "updated": "2026-08-03"
+    "updated": "2026-12-14"
   },
   {
     "name": "medical-review-topic-scout",
     "title": "Medical Review Topic Scout",
     "lane": "medical",
     "category": "Medical Research",
-    "tags": ["review", "pubmed", "topic", "biomarker"],
+    "tags": [
+      "review",
+      "pubmed",
+      "topic",
+      "biomarker"
+    ],
     "summary": "AI skill for scouting biomedical review topics from disease-mechanism and disease-biomarker pairs with PubMed evidence scanning.",
     "detail": "Designed to separate promising review angles from under-supported ideas before a manuscript project starts.",
     "repo": "https://github.com/sushuqiong/medical-review-topic-scout",
-    "demo": "",
+    "demo": "https://sushuqiong.github.io/medical-review-topic-scout/",
     "language": "Python",
     "updated": "2026-07-19"
   },
@@ -56,11 +76,16 @@
     "title": "MR Study Copilot",
     "lane": "medical",
     "category": "Causal Inference",
-    "tags": ["mendelian-randomization", "omics", "workflow", "research"],
+    "tags": [
+      "mendelian-randomization",
+      "omics",
+      "workflow",
+      "research"
+    ],
     "summary": "Execution-first Mendelian randomization workflow copilot.",
     "detail": "A focused assistant for keeping MR study setup, checks, and interpretation closer to a reproducible analysis route.",
     "repo": "https://github.com/sushuqiong/mr-study-copilot",
-    "demo": "",
+    "demo": "https://sushuqiong.github.io/mr-study-copilot/",
     "language": "Python",
     "updated": "2026-07-19"
   },
@@ -69,11 +94,16 @@
     "title": "Oncobulk Research Copilot",
     "lane": "medical",
     "category": "Bioinformatics",
-    "tags": ["oncology", "bulk-rnaseq", "privacy", "workflow"],
+    "tags": [
+      "oncology",
+      "bulk-rnaseq",
+      "privacy",
+      "workflow"
+    ],
     "summary": "Privacy-aware copilot for tumor-focused bulk transcriptome studies.",
     "detail": "A workflow layer for public or de-identified tumor transcriptome analysis, with privacy and claim-boundary guardrails.",
     "repo": "https://github.com/sushuqiong/oncobulk-research-copilot",
-    "demo": "",
+    "demo": "https://sushuqiong.github.io/oncobulk-research-copilot/",
     "language": "Python",
     "updated": "2026-07-19"
   },
@@ -82,7 +112,12 @@
     "title": "multiplot",
     "lane": "visual",
     "category": "Visualization",
-    "tags": ["R", "ggplot2", "visualization", "package"],
+    "tags": [
+      "R",
+      "ggplot2",
+      "visualization",
+      "package"
+    ],
     "summary": "One-call ggplot2 extension that approximates default plot styles from 10 graphing software and academic publication style.",
     "detail": "An R package with 29 functions and a reproducible plotting workflow for Prism, SPSS, Origin, Stata, MATLAB, JMP, and more.",
     "repo": "https://github.com/sushuqiong/multiplot",
@@ -95,12 +130,124 @@
     "title": "L-route Reflection Skill",
     "lane": "writing",
     "category": "Reflection",
-    "tags": ["reflection", "planning", "route"],
+    "tags": [
+      "reflection",
+      "planning",
+      "route"
+    ],
     "summary": "A lightweight route-reflection skill for moving from 2023 to 2025 learning and work trajectories.",
     "detail": "A smaller planning artifact that keeps reflective route choices explicit rather than scattered across notes.",
     "repo": "https://github.com/sushuqiong/l-route-reflection-skill",
-    "demo": "",
+    "demo": "https://sushuqiong.github.io/l-route-reflection-skill/",
     "language": "Markdown",
     "updated": "2026-07-19"
+  },
+  {
+    "name": "render-ascii-canvas",
+    "title": "Render ASCII Canvas",
+    "lane": "visual",
+    "category": "Creative Coding",
+    "tags": [
+      "ascii",
+      "canvas",
+      "threejs",
+      "creative-coding"
+    ],
+    "summary": "Dependency-free Canvas 2D engine and Agent Skill for live ASCII images, video, webcams and Three.js scenes.",
+    "detail": "Independent implementation with Sobel direction-aware edges, perceptual luminance ramps, temporal stabilisation, reduced-motion support and TXT/JSON export. v1.0.0 includes a downloadable .skill package.",
+    "repo": "https://github.com/sushuqiong/render-ascii-canvas",
+    "demo": "https://sushuqiong.github.io/render-ascii-canvas/",
+    "language": "JavaScript",
+    "updated": "2026-12-14"
+  },
+  {
+    "name": "avatar-frame-studio",
+    "title": "Avatar Frame Studio",
+    "lane": "visual",
+    "category": "Visual Design",
+    "tags": [
+      "avatar",
+      "design",
+      "gallery",
+      "visual"
+    ],
+    "summary": "A visual studio for creating coherent avatar-frame variations around one central character.",
+    "detail": "Preserves the original interactive gallery and design assets while providing a polished public project page.",
+    "repo": "https://github.com/sushuqiong/avatar-frame-studio",
+    "demo": "https://sushuqiong.github.io/avatar-frame-studio/",
+    "language": "HTML",
+    "updated": "2026-12-14"
+  },
+  {
+    "name": "wechat-miniprogram-content-skill",
+    "title": "WeChat Content Skill",
+    "lane": "writing",
+    "category": "Mini Program Engineering",
+    "tags": [
+      "wechat",
+      "mini-program",
+      "content",
+      "publishing"
+    ],
+    "summary": "Engineering workflow for content-driven WeChat mini programs, from content pipelines and quality gates to compliance and release.",
+    "detail": "Connects content truth sources, subpackage planning, theme systems, privacy checks and publication readiness rather than offering a disconnected code snippet collection.",
+    "repo": "https://github.com/sushuqiong/wechat-miniprogram-content-skill",
+    "demo": "https://sushuqiong.github.io/wechat-miniprogram-content-skill/",
+    "language": "Markdown",
+    "updated": "2026-12-14"
+  },
+  {
+    "name": "ai-review-revision-loop",
+    "title": "AI Review–Revision Loop",
+    "lane": "medical",
+    "category": "Evidence and Review",
+    "tags": [
+      "peer-review",
+      "revision",
+      "evidence",
+      "regression"
+    ],
+    "summary": "Evidence-first medical manuscript review, prioritised revision, full regression and scoped delivery receipts.",
+    "detail": "A streamlined workflow for multi-perspective review, P0–P3 fixes, independent re-review and explicit separation of verified results from remaining limitations.",
+    "repo": "https://github.com/sushuqiong/ai-review-revision-loop",
+    "demo": "https://sushuqiong.github.io/ai-review-revision-loop/",
+    "language": "Markdown",
+    "updated": "2026-12-14"
+  },
+  {
+    "name": "personal-website-craft",
+    "title": "Personal Website Craft",
+    "lane": "visual",
+    "category": "Web Design",
+    "tags": [
+      "personal-website",
+      "design",
+      "responsive",
+      "portfolio"
+    ],
+    "summary": "A design and implementation workflow for expressive personal websites with clear content hierarchy and responsive layouts.",
+    "detail": "Balances visual identity, typography, interaction integrity, accessibility and honest publication checks.",
+    "repo": "https://github.com/sushuqiong/personal-website-craft",
+    "demo": "https://sushuqiong.github.io/personal-website-craft/",
+    "language": "HTML",
+    "updated": "2026-12-14"
+  },
+  {
+    "name": "agent-task-reliability",
+    "title": "Agent Task Reliability",
+    "lane": "writing",
+    "category": "Agent Engineering",
+    "tags": [
+      "agents",
+      "reliability",
+      "verification",
+      "workflow"
+    ],
+    "summary": "A reliability loop for Agent tasks: observe, reconcile, repair and close with evidence.",
+    "detail": "Separates tool dispatch from observable completion, keeps progress and verification scopes explicit, and reduces premature success claims.",
+    "repo": "https://github.com/sushuqiong/agent-task-reliability",
+    "demo": "https://sushuqiong.github.io/agent-task-reliability/",
+    "language": "Markdown",
+    "updated": "2026-12-14"
   }
 ]
