@@ -764,6 +764,9 @@ initTitleRotator()
 function initBackTop() {
   const btn = document.createElement("button")
   btn.className = "back-top"
+  btn.type = "button"
+  btn.tabIndex = -1
+  btn.setAttribute("aria-hidden", "true")
   const hasArticle = !!document.querySelector(".article-content")
   btn.innerHTML = hasArticle
     ? '<svg class="ring" viewBox="0 0 44 44" aria-hidden="true"><circle class="ring-bg" cx="22" cy="22" r="19.5"/><circle class="ring-fg" cx="22" cy="22" r="19.5"/></svg><span class="back-top-rocket">🚀</span>'
@@ -787,7 +790,10 @@ function initBackTop() {
   window.addEventListener(
     "scroll",
     () => {
-      btn.classList.toggle("is-show", window.scrollY > 480)
+      const show = window.scrollY > 480
+      btn.classList.toggle("is-show", show)
+      btn.tabIndex = show ? 0 : -1
+      btn.setAttribute("aria-hidden", String(!show))
       updateProgress()
     },
     { passive: true },
@@ -842,15 +848,26 @@ async function initSearch() {
 
   const btn = document.createElement("button")
   btn.className = "search-fab"
-  btn.innerHTML = "🔍"
+  btn.type = "button"
+  btn.innerHTML = '<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m15.5 15.5 4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>'
   btn.setAttribute("aria-label", "站内搜索")
   btn.setAttribute("aria-haspopup", "dialog")
-  document.body.appendChild(btn)
+  const mobileHeader = window.matchMedia("(max-width: 640px)")
+  function placeSearchButton() {
+    const header = document.querySelector(".site-header-inner")
+    if (mobileHeader.matches && header) header.insertBefore(btn, header.querySelector(".header-cta"))
+    else if (btn.parentElement !== document.body) document.body.appendChild(btn)
+  }
+  placeSearchButton()
+  mobileHeader.addEventListener("change", placeSearchButton)
 
   const panel = document.createElement("div")
   panel.className = "search-panel"
   panel.setAttribute("role", "dialog")
   panel.setAttribute("aria-label", "站内搜索")
+  panel.setAttribute("aria-modal", "true")
+  panel.setAttribute("aria-hidden", "true")
+  panel.inert = true
   panel.innerHTML = `
     <div class="search-panel-inner">
       <div class="search-head">
@@ -866,13 +883,19 @@ async function initSearch() {
   const results = panel.querySelector(".search-results")
 
   function open() {
+    panel.inert = false
+    panel.setAttribute("aria-hidden", "false")
     panel.classList.add("is-open")
     document.body.classList.add("search-open")
     setTimeout(() => input.focus(), 80)
   }
   function close() {
+    if (!panel.classList.contains("is-open")) return
     panel.classList.remove("is-open")
+    panel.setAttribute("aria-hidden", "true")
+    panel.inert = true
     document.body.classList.remove("search-open")
+    btn.focus()
   }
 
   btn.addEventListener("click", open)
@@ -2088,15 +2111,6 @@ function initScrollChrome() {
   bar.setAttribute("aria-hidden", "true")
   document.body.appendChild(bar)
 
-  // 回到顶部
-  const topBtn = document.createElement("button")
-  topBtn.className = "back-to-top"
-  topBtn.type = "button"
-  topBtn.setAttribute("aria-label", "回到顶部")
-  topBtn.textContent = "↑"
-  document.body.appendChild(topBtn)
-  topBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }))
-
   let ticking = false
   const update = () => {
     ticking = false
@@ -2104,7 +2118,6 @@ function initScrollChrome() {
     const height = document.documentElement.scrollHeight - window.innerHeight
     const progress = height > 0 ? Math.min(1, scrollTop / height) : 0
     bar.style.width = `${progress * 100}%`
-    topBtn.classList.toggle("is-show", scrollTop > 560)
   }
   window.addEventListener(
     "scroll",
@@ -2804,7 +2817,7 @@ function initMusicPlayer() {
       </svg>
     </div>
     <div class="music-dock-inner">
-      <span class="music-cover-rot"><img data-music-cover alt="歌曲封面"></span>
+      <span class="music-cover-rot"><img data-music-cover src="${SONGS[0].cover}" alt="${SONGS[0].title} 封面" width="60" height="60"></span>
       <div class="music-now">
         <strong data-music-title>红昭愿</strong>
         <span data-music-artist>音阙诗听 · 2018</span>

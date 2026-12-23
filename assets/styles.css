@@ -14270,3 +14270,50 @@ article table tr:hover,
     animation: none !important;
   }
 }
+
+
+/* 2026-12 移动端可读性：搜索进入页头，导航独立滚动，装饰不遮正文 */
+.search-fab {
+  display: inline-grid;
+  place-items: center;
+  color: #2563eb;
+}
+.search-fab svg { display: block; }
+.site-header { z-index: 60; }
+@media (max-width: 640px) {
+  .site-header-inner {
+    flex-wrap: wrap;
+    gap: 0 12px;
+    padding-top: 9px;
+  }
+  .site-header-inner .brand { min-height: 40px; }
+  .site-header-inner .search-fab {
+    position: static;
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+    margin-left: auto;
+    border-color: rgba(37, 99, 235, 0.22);
+    background: rgba(255, 255, 255, 0.92);
+    box-shadow: 0 5px 18px rgba(15, 23, 42, 0.14);
+  }
+  .site-header-inner .nav {
+    order: 3;
+    width: 100%;
+    min-width: 0;
+    gap: 2px;
+    padding: 4px 0 8px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .site-header-inner .nav::-webkit-scrollbar { display: none; }
+  .site-header-inner .nav a { flex: 0 0 auto; }
+  .rooster { display: none; }
+  .back-top {
+    right: 14px;
+    bottom: calc(18px + env(safe-area-inset-bottom));
+  }
+  .search-panel { padding: 7vh 14px 14px; }
+}
