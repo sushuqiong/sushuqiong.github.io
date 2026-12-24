@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="Code Atlas 代码图鉴：780 张医学科研代码卡，收录 365 个 Julia 生信示例、365 张 R 科研代码卡与 50 个 Python 医学科研实例，支持搜索、筛选、复制与下载。">
+    <meta name="theme-color" content="#0a1226">
+    <title>Code Atlas 代码图鉴 · sushuqiong</title>
+    <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/styles.css?v120">
+    <link rel="stylesheet" href="/assets/launch.css?v101">
+    <link rel="stylesheet" href="/assets/code-atlas.css?v110">
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theme");
+          if (t === "dark" || t === "light") document.documentElement.dataset.theme = t;
+        } catch (e) {}
+      })();
+    </script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="sushuqiong · Deep-Space Lab">
+    <meta property="og:title" content="Code Atlas 代码图鉴 · 780 张科研代码卡">
+    <meta property="og:description" content="Julia 生信、R 科研可视化与 Python 医学图表，一座可以搜索、复制和下载的代码星图。">
+    <meta property="og:url" content="https://sushuqiong.github.io/code.html">
+    <meta property="og:image" content="https://sushuqiong.github.io/assets/og-image.webp">
+    <meta property="og:locale" content="zh_CN">
+    <meta name="twitter:card" content="summary_large_image">
+  </head>
+  <body data-page="code">
+    <a class="skip-link" href="#browser">跳到代码图鉴</a>
+    <canvas class="hero-canvas" id="starfield" aria-hidden="true"></canvas>
+    <div data-shell></div>
+    <main id="content" class="atlas-main">
+      <section class="atlas-hero" aria-labelledby="atlas-title">
+        <div class="atlas-hero-grid container">
+          <div class="atlas-hero-copy">
+            <p class="atlas-kicker"><span></span> CODE ATLAS · OPEN COLLECTION</p>
+            <h1 id="atlas-title">把科研代码，<br><em>写成一座星图。</em></h1>
+            <p class="atlas-hero-lead">从第一个 Julia 向量，到一张可发表的医学图。三种语言、780 张卡片，把生信分析与科研绘图整理成可以慢慢探索的公开图鉴。</p>
+            <div class="atlas-hero-actions">
+              <a class="atlas-button atlas-button--primary" href="#browser">开始探索 <span aria-hidden="true">↓</span></a>
+              <button class="atlas-button atlas-button--ghost" type="button" data-daily-card>打开今日卡片 <span aria-hidden="true">✦</span></button>
+            </div>
+            <dl class="atlas-hero-stats" aria-label="图鉴内容统计">
+              <div><dt>365</dt><dd>Julia 生信代码卡</dd></div>
+              <div><dt>365</dt><dd>R 科研代码卡</dd></div>
+              <div><dt>50</dt><dd>Python 科研实例</dd></div>
+            </dl>
+          </div>
+          <div class="atlas-observatory" aria-label="三种语言组成 780 张代码卡的图鉴">
+            <div class="atlas-orbit atlas-orbit--outer" aria-hidden="true"></div>
+            <div class="atlas-orbit atlas-orbit--inner" aria-hidden="true"></div>
+            <div class="atlas-core">
+              <span>OPEN CARDS</span>
+              <strong>780</strong>
+              <small>一座科研代码星图</small>
+            </div>
+            <div class="atlas-planet atlas-planet--julia"><span>JULIA</span><strong>365</strong></div>
+            <div class="atlas-planet atlas-planet--r"><span>R</span><strong>365</strong></div>
+            <div class="atlas-planet atlas-planet--python"><span>PYTHON</span><strong>50</strong></div>
+            <span class="atlas-star atlas-star--one" aria-hidden="true">✦</span>
+            <span class="atlas-star atlas-star--two" aria-hidden="true">·</span>
+            <div class="atlas-observatory-foot"><i></i> INDEX ONLINE <span>2026.12</span></div>
+          </div>
+        </div>
+        <div class="atlas-hero-bottom container" aria-hidden="true"><span>READ</span><i></i><span>RUN</span><i></i><span>ADAPT</span><b>SCROLL TO EXPLORE ↓</b></div>
+      </section>
+
+      <section class="atlas-browser" id="browser" aria-labelledby="browser-title">
+        <div class="container">
+          <header class="atlas-section-head">
+            <div>
+              <p class="atlas-section-kicker">THE CODE OBSERVATORY</p>
+              <h2 id="browser-title">从一张卡片，开始一次分析。</h2>
+            </div>
+            <p>每张卡片保留用途、代码和注意事项。先找到相近的问题，再把模拟数据替换成自己的合规数据。</p>
+          </header>
+
+          <div class="atlas-language-tabs" role="tablist" aria-label="编程语言">
+            <button class="atlas-language is-active" type="button" role="tab" aria-selected="true" data-language="julia">
+              <span class="atlas-language-index">01</span><span class="atlas-language-name">Julia</span><strong>365</strong><small>生信代码日课 · 基础到进阶</small>
+            </button>
+            <button class="atlas-language" type="button" role="tab" aria-selected="false" data-language="r" tabindex="-1">
+              <span class="atlas-language-index">02</span><span class="atlas-language-name">R</span><strong>365</strong><small>10 大分类 · 161 张源项目配图</small>
+            </button>
+            <button class="atlas-language" type="button" role="tab" aria-selected="false" data-language="python" tabindex="-1">
+              <span class="atlas-language-index">03</span><span class="atlas-language-name">Python</span><strong>50</strong><small>科研实例 · 本轮逐份实跑出图</small>
+            </button>
+          </div>
+
+          <div class="atlas-controls" aria-label="代码筛选工具">
+            <label class="atlas-search">
+              <span class="sr-only">搜索代码卡</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"></circle><path d="m15.5 15.5 4.2 4.2"></path></svg>
+              <input type="search" data-search placeholder="搜索主题、标签或代码，例如：生存、热图、GC…" autocomplete="off">
+              <kbd>/</kbd>
+            </label>
+            <label class="atlas-select"><span>分类</span><select data-category aria-label="按分类筛选"><option value="all">全部分类</option></select></label>
+            <label class="atlas-select"><span>难度</span><select data-difficulty aria-label="按难度筛选"><option value="all">全部难度</option></select></label>
+            <button class="atlas-tool-button" type="button" data-daily-card><span aria-hidden="true">✦</span> 每日一卡</button>
+            <button class="atlas-tool-button atlas-tool-button--reset" type="button" data-reset><span aria-hidden="true">↺</span> 重置</button>
+          </div>
+
+          <div class="atlas-view-row">
+            <div class="atlas-view-switch" role="group" aria-label="浏览方式">
+              <button type="button" class="is-active" data-scope="featured" aria-pressed="true">精选 <span data-featured-count>6</span></button>
+              <button type="button" data-scope="all" aria-pressed="false">完整库 <span data-all-count>365</span></button>
+            </div>
+            <p data-view-note>先看精选；搜索与筛选始终覆盖完整图鉴。</p>
+          </div>
+
+          <div class="atlas-result-line">
+            <p><strong data-result-count>正在载入图鉴…</strong><span data-result-context></span></p>
+            <span class="atlas-batch-note">分批呈现 · 代码完整保留</span>
+          </div>
+
+          <div class="atlas-grid" data-grid aria-live="polite" aria-busy="true"></div>
+          <div class="atlas-empty" data-empty hidden>
+            <span aria-hidden="true">⌁</span>
+            <h3>这片星域暂时没有结果</h3>
+            <p>试试更短的关键词，或清除分类与难度筛选。</p>
+            <button class="atlas-button atlas-button--dark" type="button" data-reset>清除全部筛选</button>
+          </div>
+          <div class="atlas-load-wrap"><button class="atlas-load-more" type="button" data-load-more>再探索 24 张 <span aria-hidden="true">↓</span></button></div>
+          <noscript><p class="atlas-noscript">请启用 JavaScript 以检索代码卡；R 与 Python 源码也可在 <a href="/assets/code-atlas/manifest.json">内容清单</a>中找到。</p></noscript>
+        </div>
+      </section>
+
+      <section class="atlas-notes" aria-labelledby="notes-title">
+        <div class="container">
+          <div class="atlas-notes-head"><p class="atlas-section-kicker">PROVENANCE &amp; BOUNDARIES</p><h2 id="notes-title">公开代码，也公开验证边界。</h2></div>
+          <div class="atlas-note-grid">
+            <article><span>01 / JULIA</span><h3>源项目实跑记录</h3><p>365 张卡片保留源项目的 Julia／包版本、运行耗时与输出示例。源项目记录为 365／365 实跑通过；本站本次未逐条重新执行。</p></article>
+            <article><span>02 / R</span><h3>完整保留源项目内容</h3><p>365 张卡保留原编号、10 大分类与 161 张源项目运行配图，已通过字段、编号、路径和资源完整性校验。安装教学卡已改为依赖检查；本站本轮未重新执行 R 运行时。</p></article>
+            <article><span>03 / PYTHON</span><h3>50 份逐份实际运行</h3><p>50 个公开脚本均已在本轮独立执行并生成展示图，覆盖统计检验、临床预测、机器学习与组学可视化。全部使用模拟数据，不读取本地输入文件。</p></article>
+          </div>
+          <p class="atlas-ethics">这些卡片用于学习与方法参考，不构成医学建议。用于真实研究时，请检查数据合规、统计假设、依赖版本和完整分析流程。</p>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="atlas-dialog" data-dialog aria-labelledby="dialog-title">
+      <div class="atlas-dialog-shell">
+        <header class="atlas-dialog-head">
+          <div><p data-dialog-kicker></p><h2 id="dialog-title" data-dialog-title></h2><p data-dialog-brief></p></div>
+          <button class="atlas-dialog-close" type="button" data-dialog-close aria-label="关闭代码详情">×</button>
+        </header>
+        <div class="atlas-dialog-actions">
+          <button class="atlas-button atlas-button--primary" type="button" data-copy>复制完整代码</button>
+          <button class="atlas-button atlas-button--ghost-light" type="button" data-download>下载源码</button>
+          <span data-dialog-tags></span>
+        </div>
+        <div class="atlas-dialog-body">
+          <section class="atlas-code-panel" aria-label="完整源代码">
+            <div class="atlas-code-panel-head"><span data-dialog-file></span><button type="button" data-copy>复制</button></div>
+            <pre tabindex="0"><code data-dialog-code></code></pre>
+          </section>
+          <aside class="atlas-detail-panel" data-dialog-details></aside>
+        </div>
+      </div>
+    </dialog>
+    <div class="atlas-toast" role="status" aria-live="polite" data-toast></div>
+    <div data-footer></div>
+    <script src="/assets/vendor/anime.min.js"></script>
+    <script type="module" src="/assets/site.js?v120"></script>
+    <script type="module" src="/assets/code-atlas.js?v110"></script>
+  </body>
+</html>

@@ -1,6 +1,7 @@
 const navItems = [
   { href: "/", label: "首页" },
   { href: "/skills.html", label: "Skills" },
+  { href: "/code.html", label: "代码" },
   { href: "/skill.html", label: "Skill" },
   { href: "/wechat.html", label: "公众号" },
   { href: "/archives/", label: "归档" },
@@ -86,6 +87,7 @@ if (footer) {
         </div>
         <div class="footer-links">
           <a href="/skills.html">Skills</a>
+          <a href="/code.html">代码图鉴</a>
           <a href="/wechat.html">公众号</a>
           <a href="/projects/">项目</a>
           <a href="/about/">关于</a>
@@ -832,6 +834,7 @@ async function initSearch() {
     { title: "公众号精选", url: "/wechat.html", desc: "Oncology树鸡的生信代码" },
     { title: "关于我", url: "/about/", desc: "医学博士 · 代码与 AI 爱好者" },
     { title: "技能中心", url: "/skills.html", desc: "公开 skills 与工具链" },
+    { title: "Code Atlas · 代码图鉴", url: "/code.html", desc: "780 条 Julia、R 与 Python 医学科研代码，精选策展、完整检索、复制与下载" },
   ]
   let posts = []
   try {

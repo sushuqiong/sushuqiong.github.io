@@ -1,0 +1,2 @@
+sessionInfo()
+writeLines(capture.output(sessionInfo()), 'session_info.txt')

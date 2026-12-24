@@ -1,6 +1,6 @@
 # sushuqiong.github.io
 
-个人主页 + skills 展示 + 公众号精选 + 灵感电台的 GitHub Pages 站点。**「深空实验室」主题，v56**。
+个人主页 + Code Atlas 代码图鉴 + skills 展示 + 公众号精选 + 灵感电台的 GitHub Pages 站点。**「深空实验室」主题**。
 
 纯原生 HTML / CSS / JavaScript，零框架、零构建，GitHub Pages 直接托管（17 页 + 20 静态资源，全站 gzip + WebP）。
 
@@ -42,6 +42,7 @@
 | 路径 | 说明 |
 |---|---|
 | `index.html` | 首页（Hero + 路线 + 宣言 + 灵感电台 + 学术 + Skills + 公众号 + 更新） |
+| `code.html` | **Code Atlas 代码图鉴**（780 条：Julia 365 / R 365 / Python 50；精选策展、完整检索、复制与下载） |
 | `skills.html` | 公开 GitHub skills 中心（三条 lane + 筛选 + 详情弹窗） |
 | `skill.html` | 本站构建 Skill 展示页 |
 | `wechat.html` | 公众号公开检索精选（翻牌卡 + 弹窗） |
@@ -51,7 +52,8 @@
 | `archives/` | 归档时间线 + RSS 订阅入口 |
 | `about/` | 关于页（统计卡 + 兴趣标签 + 留言板） |
 | `skills/personal-website-craft/` | **本站构建 Skill（SKILL.md）** |
-| `assets/` | styles.css（~10700 行）/ site.js / vendor/anime.min.js / backgrounds / music / pub-imgs / og-image.webp |
+| `assets/code-atlas*` | 代码图鉴样式、交互、JSON 数据、清理后的 R / Python 源码与 WebP 预览 |
+| `assets/` | styles.css / site.js / vendor/anime.min.js / backgrounds / music / pub-imgs / og-image.webp |
 | `sitemap.xml` / `robots.txt` / `feed.xml` | SEO 与订阅 |
 
 ## 🚀 本地预览
@@ -59,8 +61,11 @@
 ```bash
 git clone https://github.com/sushuqiong/sushuqiong.github.io.git
 cd sushuqiong.github.io
-python -m http.server 8777   # 打开 http://127.0.0.1:8777
+npm install
+npm run dev -- --port 7100
 ```
+
+也可以使用 `python -m http.server 8777` 直接预览；GitHub Pages 不需要构建步骤。
 
 ## 📌 隐私声明
 

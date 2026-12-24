@@ -1,0 +1,10 @@
+# seu <- NormalizeData(seu)
+# seu <- FindVariableFeatures(seu, nfeatures = 2000)
+# seu <- ScaleData(seu)
+# seu <- RunPCA(seu, npcs = 50)
+# ElbowPlot(seu, ndims = 50)             # 选 PC 数
+# seu <- FindNeighbors(seu, dims = 1:20)
+# seu <- FindClusters(seu, resolution = 0.5)
+# seu <- RunUMAP(seu, dims = 1:20)
+# DimPlot(seu, label = TRUE)
+cat("resolution 越大簇越细；0.4-1.0 常用，配合 clustree 选\n")

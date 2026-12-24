@@ -1,0 +1,2 @@
+library(readxl)
+data <- read_excel('data.xlsx', sheet = 1)

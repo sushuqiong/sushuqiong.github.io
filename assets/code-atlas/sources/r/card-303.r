@@ -1,0 +1,7 @@
+# library(Seurat)
+# counts <- Read10X("filtered_feature_bc_matrix/")
+# seu <- CreateSeuratObject(counts, project = "GC", min.cells = 3, min.features = 200)
+# seu[["percent.mt"]] <- PercentageFeatureSet(seu, pattern = "^MT-")
+# VlnPlot(seu, features = c("nFeature_RNA", "nCount_RNA", "percent.mt"), ncol = 3)
+# seu <- subset(seu, nFeature_RNA > 200 & nFeature_RNA < 6000 & percent.mt < 20)
+cat("质控三指标：基因数、UMI 数、线粒体比例；阈值按组织类型调整\n")

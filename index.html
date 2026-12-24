@@ -7,8 +7,9 @@
     <meta name="theme-color" content="#0a1226">
     <title>sushuqiong · 医学研究，代码与 AI 的公开工作台</title>
     <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="/assets/styles.css?v118">
-    <link rel="stylesheet" href="/assets/launch.css?v100">
+    <link rel="stylesheet" href="/assets/styles.css?v120">
+    <link rel="stylesheet" href="/assets/launch.css?v101">
+    <link rel="stylesheet" href="/assets/code-atlas.css?v110">
   <script>
   (function () {
     try {
@@ -131,6 +132,32 @@
           </aside>
         </div>
         <div class="hero-scroll-hint" aria-hidden="true">SCROLL</div>
+      </section>
+
+      <section class="section atlas-home-section reveal" id="code-atlas" aria-labelledby="code-atlas-title">
+        <div class="container">
+          <div class="atlas-home">
+            <div class="atlas-home-copy">
+              <p class="atlas-section-kicker">NEW · CODE ATLAS / 780 CARDS</p>
+              <h2 id="code-atlas-title">把科研代码，<br>写成一座星图。</h2>
+              <p>365 张 Julia 生信卡、365 张 R 科研卡与 50 个 Python 实跑实例。每种语言先看 6 张精选，再按主题进入完整检索库，不让内容数量成为浏览负担。</p>
+              <div class="atlas-home-stats"><span><strong>365</strong>Julia 日课</span><span><strong>365</strong>R 科研卡</span><span><strong>50</strong>Python 实例</span></div>
+              <a class="atlas-button atlas-button--primary" href="/code.html">进入 Code Atlas <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="atlas-home-visual" aria-hidden="true">
+              <div class="atlas-home-window">
+                <div class="atlas-home-window-bar"><i></i><i></i><i></i><span>code-atlas / survival.r</span></div>
+                <pre><em>library</em>(survival)
+fit &lt;- survfit(
+  Surv(months, status) ~ group,
+  data = simulated_followup
+)
+<span># 从一张卡片，开始一次分析。</span></pre>
+                <div class="atlas-home-window-foot"><span>SIMULATED DATA · READ / RUN / ADAPT</span><span>OPEN ↗</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
       <section class="section launch-section reveal" id="launch" aria-labelledby="launch-title">
@@ -533,6 +560,6 @@
     </main>
     <div data-footer></div>
         <script src="/assets/vendor/anime.min.js"></script>
-<script type="module" src="/assets/site.js?v118"></script>
+<script type="module" src="/assets/site.js?v120"></script>
   </body>
 </html>

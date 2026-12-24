@@ -1,0 +1,5 @@
+library(microeco)
+t1 <- trans_alpha$new(dataset = mt, group = 'Group')
+t1$cal_alphadiv(measures = c('Shannon', 'Observed'))
+t1$cal_diff(method = 'wilcox')
+t1$plot_alpha(measure = 'Shannon')
