@@ -436,3 +436,95 @@ body[data-page="skills"] main a.skills-launch-banner:hover {
     transform: none;
   }
 }
+
+/* Compact reciprocal entry to the Frame Atelier gallery. */
+.frame-atelier-entry {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 20px;
+  min-height: 82px;
+  margin-top: 20px;
+  padding: 16px 22px;
+  border: 1px solid oklch(0.65 0.1 220 / 0.38);
+  border-radius: 16px;
+  background: oklch(0.26 0.055 253 / 0.72);
+  text-decoration: none;
+  transition: transform 180ms ease-out, border-color 180ms ease-out;
+}
+
+main .frame-atelier-entry:link,
+main .frame-atelier-entry:visited,
+main .frame-atelier-entry:hover {
+  color: var(--launch-paper-100);
+}
+
+.frame-atelier-entry:hover {
+  transform: translateY(-2px);
+  border-color: var(--launch-cyan-400);
+}
+
+.frame-atelier-entry:focus-visible {
+  outline: 3px solid var(--launch-coral-400);
+  outline-offset: 4px;
+}
+
+.frame-atelier-mark {
+  color: var(--launch-accent);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 38px;
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+.frame-atelier-copy strong,
+.frame-atelier-copy small {
+  display: block;
+}
+
+.frame-atelier-copy strong {
+  margin-bottom: 4px;
+  color: var(--launch-paper-100);
+  font-size: 18px;
+  line-height: 1.35;
+}
+
+.frame-atelier-copy small {
+  color: var(--launch-muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.frame-atelier-arrow {
+  color: var(--launch-cyan-400);
+  font-size: 25px;
+}
+
+@media (max-width: 640px) {
+  .frame-atelier-entry {
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .frame-atelier-mark {
+    font-size: 32px;
+  }
+
+  .frame-atelier-copy strong {
+    font-size: 16px;
+  }
+
+  .frame-atelier-copy small {
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .frame-atelier-entry {
+    transition: none;
+  }
+
+  .frame-atelier-entry:hover {
+    transform: none;
+  }
+}
